@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "high-contrast",
+  "name": "Theme Plugins",
+  "version": "0.1.0",
+  "description": "A dark theme with white text on black, light blue borders, orange focus rings and matching editor and terminal colors.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "high-contrast-orange",
+        "title": "High Contrast",
+        "path": "themes/high-contrast-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "high-contrast-orange",
+        "title": "High Contrast",
+        "path": "terminal/high-contrast-dark.json"
+      }
+    ]
+  },
+  "license": "MIT",
+  "capabilities": []
+}

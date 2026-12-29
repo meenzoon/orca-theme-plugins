@@ -3,7 +3,7 @@
   "id": "high-contrast",
   "name": "Theme Plugins",
   "version": "0.1.0",
-  "description": "High contrast dark and light themes with matching editor and terminal colors.",
+  "description": "High Contrast and ANSI Classic themes, dark and light, with matching editor and terminal colors.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -19,6 +19,16 @@
         "id": "high-contrast-light",
         "title": "High Contrast Light",
         "path": "themes/high-contrast-light.json"
+      },
+      {
+        "id": "ansi-classic-dark",
+        "title": "ANSI Classic Dark",
+        "path": "themes/ansi-classic-dark.json"
+      },
+      {
+        "id": "ansi-classic-light",
+        "title": "ANSI Classic Light",
+        "path": "themes/ansi-classic-light.json"
       }
     ],
     "terminalThemes": [
@@ -31,6 +41,16 @@
         "id": "high-contrast-light",
         "title": "High Contrast Light",
         "path": "terminal/high-contrast-light.json"
+      },
+      {
+        "id": "ansi-classic-dark",
+        "title": "ANSI Classic Dark",
+        "path": "terminal/ansi-classic-dark.json"
+      },
+      {
+        "id": "ansi-classic-light",
+        "title": "ANSI Classic Light",
+        "path": "terminal/ansi-classic-light.json"
       }
     ]
   },
